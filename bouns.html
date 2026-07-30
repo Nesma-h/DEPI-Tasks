@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Home Page</title>
+    <style>
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+
+        nav {
+            background: #333;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .pages {
+            flex: 2;
+        }
+
+        .profile {
+            flex: 2;
+        }
+
+        aside {
+            flex: 1;
+        }
+
+        section,
+        aside {
+            border: 1px solid gray;
+            padding: 15px;
+        }
+
+        footer {
+            text-align: center;
+            background: #f0f0f0;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="./Imgs/logo.jpg" alt="Logo" width="100">
+        <h1>My Website</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact Us</a>
+    </nav>
+
+    <main>
+
+        <section class="pages">
+            <h2>My Pages Online</h2>
+
+            <iframe width="350" height="220" src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+            </iframe>
+        </section>
+
+        <section class="profile">
+            <h2>My Profile</h2>
+
+            <p><strong>Name:</strong> Nesma Hesham</p>
+            <p><strong>Age:</strong> 21</p>
+            <p><strong>Address:</strong> Banha</p>
+            <p><strong>Phone:</strong> 01000000000</p>
+
+            <p>
+                <strong>Faculty:</strong>
+                <a href="https://fci.bu.edu.eg/">
+                    Faculty of Computers and Artificial Intelligence
+                </a>
+            </p>
+
+            <h3>Hobbies</h3>
+
+            <ol>
+                <li>Reading</li>
+                <li>Programming</li>
+                <li>Football</li>
+            </ol>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:nesmaahh1@gmail.com">
+                    nesma@example.com
+                </a>
+            </p>
+
+        </section>
+
+        <aside>
+            <h2>News</h2>
+
+            <ul>
+                <li>Welcome to my website.</li>
+                <li>ITI HTML5 Assignment.</li>
+                <li>Learning Semantic Elements.</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer>
+        <a href="#">Top of Page</a>
+        <p>Copyright &copy; are reserved to ITI.</p>
+    </footer>
+
+</body>
+
+</html>
