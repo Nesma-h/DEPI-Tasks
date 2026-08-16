@@ -164,13 +164,16 @@ section .detail p {
 }
 .layout i {
   font-size: 40px;
+  color: white;
 }
 .layout span {
   font-size: 30px;
+  color: white;
 }
 .layout p {
   font-size: 18px;
   line-height: 2;
+  color: white;
 }
 
 
