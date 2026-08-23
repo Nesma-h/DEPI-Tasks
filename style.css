@@ -381,6 +381,83 @@ section .detail p {
 .item h3 {
   color: #aac644;
 }
+
+.contact-us {
+  width: 100%;
+    background: #fcfaf5;
+    padding: 60px 10%;
+}
+
+.contact-wrapper {
+    display: flex;
+    
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.contact-image {
+    width: 50%;
+}
+
+.contact-image img {
+    width: 100%;
+    height: 100%;
+}
+
+.contact-form-wrapper {
+    width: 50%;
+    padding: 20px;
+}
+
+.contact-form-wrapper h2 {
+    font-weight: 900;
+    margin-bottom: 30px;
+    font-size: 50px;
+  color: #f8a715;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form .form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-form .form-row input {
+    width: 50%;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    font-size: 15px;
+    color: #666;
+    outline: none;
+}
+
+.contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: #a4cc3f;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+}
+
+
 footer{
   background-color: #61794A;
   color: white;
