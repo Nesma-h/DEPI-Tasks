@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}:root{
+    --blue:#0084D6;
+}
+img{
+    width: 100%;
+}
+body{
+    font-family: "Lato", sans-serif;
+}header{
+    background-image: linear-gradient(#011e305c, #0084d63f),
+                  url("./images/home-new-bg-free-img.jpg");;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}nav{
+    background-color:#06263a3f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    color: white;
+}.l-nav{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}.l-nav img{
+    width: 150px;
+}.l-nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+}.r-nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}.r-nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+    cursor: pointer;
+}.r-nav >span{
+    font-weight: 700;
+    cursor: pointer;
+}.r-nav .bag{
+    position: relative;
+    cursor: pointer;
+}
+.r-nav .bag span{
+    position: absolute;
+    top: -10px;
+    right: -5px;
+    background-color: white;
+    color: black;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+}.hero{
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 0 10%;
+    height: 80%;
+}.hero .content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}.hero .content h1{
+    font-size: 65px;
+}.hero .content p{
+    font-size: 30px;
+    font-weight: 700;
+}.hero .content .buttons{
+    display: flex;
+    gap: 25px;
+}.hero .content .buttons button{
+    padding: 15px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: 0.3s;
+}.hero .content .buttons button:first-child:hover{
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+.hero .content .buttons button:nth-child(2){
+    background-color: transparent;
+    color: white;
+}.hero .content .buttons button:nth-child(2):hover{
+    background-color: white;
+    color: black;
+}.cards{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 80px 10%;
+}.cards .images{
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-around;
+    align-items: center;
+}.cards .images div{
+    width: 10%;
+}.cards .d-cards{
+    display: flex;
+    gap: 40px;  
+}.cards .d-cards .d-card{
+    position: relative;
+}.cards .d-cards .d-card .content{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #112a3987;
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 25px;
+    padding: 25px;
+} .cards .d-cards .d-card .content button{
+    width: max-content;
+    text-transform: uppercase;
+    padding: 15px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: 0.5s;
+} .cards .d-cards .d-card .content button:hover{
+    border-color:black ;
+    background-color: black;
+    color: white;
+} .cards .d-cards .d-card img{
+    height: 450px;
+}
