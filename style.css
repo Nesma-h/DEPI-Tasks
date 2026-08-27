@@ -155,4 +155,58 @@ body{
     color: white;
 } .cards .d-cards .d-card img{
     height: 450px;
+}.feature{
+    padding: 70px 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    background-color: #F5F7F9;
+}.feature h2{
+    font-size: 50px;
+    position: relative;
+}.feature h2::after{
+    content: '';
+    width: 40%;
+    position: absolute;
+    bottom: -20px;
+    left: 30%;
+    background-color: var(--blue);
+    height: 2px;
+}.products{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+}.products .product{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}.products .product .image{
+    position: relative;
+    transition: 0.3s;
+}.products .product .image .cart{
+    position: absolute;
+    top:20px;
+    right: 15px;
+    background-color: white;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 50%;
+    color: black;
+    border: 1px black solid;
+    opacity: 0;;
+    transition: 0.3s;
+}.products .product .image:hover .cart{
+    opacity: 1;;
+}.products .product .details{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}.products .product .details span{
+    color: gray;
+    font-size: 14px;
+}.products .product .details p{
+    font-weight: 700;
 }
