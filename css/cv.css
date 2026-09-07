@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e5e7eb;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.cv {
+  width: min(1200px, 94%);
+  margin: 30px auto;
+  background: white;
+  box-shadow: 0 5px 25px rgba(0,0,0,.08);
+}
+
+.cv-header {
+  min-height: 280px;
+  padding: 35px;
+  background: #111827;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.cv-header img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  display: block;
+}
+
+.cv-header h1 {
+  font-size: 6vw;
+  max-font-size: 70px;
+  line-height: 1;
+  margin: 8px 0;
+}
+
+.role {
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+}
+
+.profile {
+  grid-column: span 5;
+  padding: 35px;
+  background: #f3f4f6;
+}
+
+.main-cv {
+  grid-column: span 11;
+  padding: 35px;
+}
+
+.profile h2,
+.main-cv h2 {
+  margin: 20px 0 10px;
+  border-bottom: 2px solid #111827;
+  padding-bottom: 5px;
+}
+
+.profile h2:first-child {
+  margin-top: 0;
+}
+
+.profile ul {
+  padding-left: 20px;
+}
+
+.main-cv section {
+  margin-bottom: 28px;
+}
+
+.item {
+  padding: 15px 0;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.project-list > div {
+  flex: 1 1 220px;
+  border: 1px solid #d1d5db;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.project-list span {
+  display: block;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+@media (max-width: 900px) {
+  .cv-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cv-header img {
+    max-width: 240px;
+  }
+
+  .cv-header h1 {
+    font-size: 9vw;
+  }
+
+  .profile {
+    grid-column: span 16;
+  }
+
+  .main-cv {
+    grid-column: span 16;
+  }
+}
+
+@media (max-width: 600px) {
+  .cv {
+    width: 100%;
+    margin: 0;
+  }
+
+  .cv-header {
+    padding: 25px 20px;
+  }
+
+  .cv-header img {
+    max-width: 180px;
+  }
+
+  .cv-header h1 {
+    font-size: 12vw;
+  }
+
+  .profile,
+  .main-cv {
+    padding: 25px 20px;
+  }
+}
