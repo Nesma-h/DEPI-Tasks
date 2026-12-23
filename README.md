@@ -6,6 +6,8 @@ Every page is hand-written **HTML and CSS**: no frameworks, no JavaScript. Font 
 
 Each folder below was its own repository. Its commits are merged here with their original history, so the authors and dates are unchanged. Folders are listed oldest to newest, the way the track went.
 
+Every folder also has its own short README with what it builds, the stack and the date.
+
 | Folder | What it is | Stack | Last commit | Commits |
 | --- | --- | --- | --- | --- |
 | [Ass1-DEPI](Ass1-DEPI) | Three linked pages: welcome, home and contact. | HTML, CSS | 2026-07-26 | 1 |
