@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Page</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form action="Thankyou.htm" method="get">
+
+      
+        <input type="hidden" name="user_id" value="1001">
+
+        <p>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="firstname" required tabindex="1" accesskey="f">
+        </p>
+
+        <p>
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lastname" required tabindex="2" accesskey="l">
+        </p>
+
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required tabindex="3" accesskey="e">
+        </p>
+
+
+        <p>
+            <label for="pwd">Password:</label><br>
+            <input type="password" id="pwd" name="password" required tabindex="4" accesskey="p">
+        </p>
+
+
+        <p>
+            <label for="repwd">Repeat Password:</label><br>
+            <input type="password" id="repwd" name="repeat_password" required tabindex="5" accesskey="r">
+        </p>
+
+
+        <p>
+            <label for="dob">Birth Date:</label><br>
+            <input type="date" id="dob" name="birthdate" tabindex="6" accesskey="b">
+        </p>
+
+        <p>
+            <label for="pic">User Picture:</label><br>
+            <input type="file" id="pic" name="user_picture" accept="image/*" tabindex="7">
+        </p>
+
+        <p>
+            Gender:<br>
+            <input type="radio" id="male" name="gender" value="male" tabindex="8">
+            <label for="male">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="female" tabindex="9">
+            <label for="female">Female</label>
+        </p>
+
+        <p>
+            <label for="faculty">Faculty:</label><br>
+            <select id="faculty" name="faculty" tabindex="10">
+                <option value="">--Select Faculty--</option>
+                <option value="cs">Computer Science</option>
+                <option value="engineering">Engineering</option>
+                <option value="science">Science</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>Interests</legend>
+            <input type="checkbox" id="prog" name="interests[]" value="programming" tabindex="11">
+            <label for="prog">Programming</label><br>
+
+            <input type="checkbox" id="read" name="interests[]" value="reading" tabindex="12">
+            <label for="read">Reading</label><br>
+
+            <input type="checkbox" id="swim" name="interests[]" value="swimming" tabindex="13">
+            <label for="swim">Swimming</label>
+        </fieldset>
+
+        <p>
+            <label for="about">About You:</label><br>
+            <textarea id="about" name="about" rows="4" cols="50" tabindex="14"></textarea>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required tabindex="15">
+            <label for="terms">I agree to <a href="terms.html" target="_blank">terms and conditions</a></label>
+        </p>
+
+
+        <p>
+            <input type="submit" value="Submit" tabindex="16" accesskey="s">
+            <input type="reset" value="Reset" tabindex="17">
+        </p>
+
+    </form>
+
+</body>
+</html>
